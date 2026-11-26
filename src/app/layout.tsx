@@ -13,11 +13,11 @@ export default function RootLayout({ children }: {children: React.ReactNode}) {
         <header>
           <h1>HEADER</h1>
         </header>
-        <div className="bg-gray-500">
+        <div >
           {children}
         </div>
         <footer>
-          <h1>FOOTER</h1>
+          <h1 >FOOTER</h1>
         </footer>
       </body>
     </html>

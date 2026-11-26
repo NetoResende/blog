@@ -1,0 +1,75 @@
+{ "post": [
+  {
+    "id": "99f8add4-7684-a316-616271db199e",
+    "title": "Rotina matinal de pessoas altamente eficazes",
+    "slug": "rotina-matinal-de-pessoas-altamente-eficazes",
+    "except": "O Next.js também é uma boa escolha para quem quer se preocupar com performace e SEO.",
+    "content": "O Next.js também é uma boa escolha para quem quer se preocupar com performace e SEO.",
+    "coverImageUrl": "/images/bryen_8.png",
+    "published": true,
+    "createdAt": "2025-04-08T00:24:38.616Z",
+    "updatedAt": "2025-04-08T00:33:56.907Z",
+    "author": "Isabel Nunes"
+  },
+  {
+    "id": "afa086e4-53ea-492d-acf2-7c2966d83fcd",
+    "title": "Dicas para manter a saúde mental em dia",
+    "slug": "dicas-para-manter-a-saúde-mental-em-dia",
+    "except": "Em vez de configurar tudo manualmente, basta criar um arquivo com o nome certo e o Next.js entende.",
+    "content": "Em vez de configurar tudo manualmente, basta criar um arquivo com o nome certo e o Next.js entende.",
+    "coverImageUrl": "/images/bryen_6.png",
+    "published": true,
+    "createdAt": "2025-04-07T00:24:38.616Z",
+    "updatedAt": "2025-04-07T00:33:56.907Z",
+    "author": "Marina Duarte"
+  },
+  {
+    "id": "1b6a5f57-8a19-4933-91f4-1af678464ded",
+    "title": "Como a escrita pode mudar sua carreira",
+    "slug": "como-a-escrita-pode-mudar-sua-carreira",
+    "except": "Muitas empresas e desenvolvedores individuais escolhem o Next.js porque ele consegue um.",
+    "content": "Muitas empresas e desenvolvedores individuais escolhem o Next.js porque ele consegue um.",
+    "coverImageUrl": "/images/bryen_9.png",
+    "published": true,
+    "createdAt": "2025-04-07T00:24:38.616Z",
+    "updatedAt": "2025-04-07T00:33:56.907Z",
+    "author": "Pedro Martins"
+  },
+  {
+    "id": "9eb8b7ac-2b48-4835-880a-a1c798e1a595",
+    "title": "This-will create the dillinger image and pull in the necessary dependencies.",
+    "slug": "this-will-create-the-dillinger-image-and-pull-in-the-necessary-dependencies.",
+    "except": "**Disclaimer:** this API may change a lot since it is still under development.",
+    "content": "Disclaimer: this API may change a lot since it is still under development.",
+    "coverImageUrl": "/images/bryen_3.png",
+    "published": true,
+    "createdAt": "2025-04-05T00:24:38.616Z",
+    "updatedAt": "2025-04-05T00:33:56.907Z",
+    "author": "Luiz Otávio"
+  },
+  {
+    "id": "6b204dab-2312-4525-820a-a0463560835f",
+    "title": "Como a tecnologia impacta nosso bem-está.",
+    "slug": "como-a-tecnologia-impacta-nosso-bem-está.",
+    "except": "Também ajuda a organizar melhor os arquivos e componentes, o que facilita a manutenção do projeto.",
+    "content": "Também ajuda a organizar melhor os arquivos e componentes, o que facilita a manutenção do projeto.",
+    "coverImageUrl": "/images/bryen_5.png",
+    "published": false,
+    "createdAt": "2025-03-30T07:11:33.616Z",
+    "updatedAt": "2025-04-05T00:14:03.175Z",
+    "author": "Lucas Lima"
+  },
+  {
+    "id": "76396dd3-9581-43b5-856d-fe1a78714e8c",
+    "title": "Os desafios do trabalho remoto moderno.",
+    "slug": "os-desafios-do-trabalho-remoto-moderno.",
+    "except": "Ele surgio como uma solução para simplificar tarefas comuns que os desenvolvedores enfrentam.",
+    "content": "Ele surgio como uma solução para simplificar tarefas comuns que os desenvolvedores enfrentam.",
+    "coverImageUrl": "/images/bryen_1.png",
+    "published": true,
+    "createdAt": "2025-03-08T13:13:13",
+    "updatedAt": "2025-03-08T13:13:13",
+    "author": "João Silva"
+  }
+]
+}

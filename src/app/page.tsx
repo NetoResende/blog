@@ -1,7 +1,11 @@
+  // 'use client' /--->    lado cliente
+
+import Header from "@/components/Header";
+
 export default function Home() {
   return (
     <div>
-      <h1>App Principal</h1>
+      <Header/>
     </div>
   );
 }
