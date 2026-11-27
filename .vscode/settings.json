@@ -3,4 +3,12 @@
     "editor.fontSize": 18,
     "terminal.integrated.fontSize": 16,
     "editor.tabSize": 2,
+
+
+    "code-runner.clearPreviousOutput": true,
+    "code-runner.runInTerminal": true,
+    "code-runner.ignoreSelection": true,
+    "code-runner.executorMap": {
+      "typescript": "clear; npx tsx"
+    }
 }
