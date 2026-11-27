@@ -1,5 +1,6 @@
 import { postModel } from "@/models/post/post-model"
 
 export interface PostRepository {
-  async findAll(): Promise<postModel[]>{};
+ findAll(): Promise<postModel[]>;
+ findById( id: string ): Promise<postModel>;
 }
