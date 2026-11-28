@@ -3,7 +3,6 @@ import { PostRepository } from "./post-repository";
 import { resolve } from "path";
 import { readFile } from 'fs/promises'
 
-
 const ROOT_DIR = process.cwd();
 const JSON_POSTS_FILE_PACH = resolve(ROOT_DIR, 'src', 'db', 'seed', 'posts.json')
 
@@ -27,9 +26,7 @@ export class JsonPostRepository implements PostRepository{
     if(!post) throw new Error("Post não encontrado!");
     return post;
   }
-
 }
 
 
-export const postRepository: PostRepository = new JsonPostRepository();
 
