@@ -1,11 +1,10 @@
-  // 'use client' /--->    lado cliente
-
-import Header from "@/components/Header";
+import SpinLoader from "@/components/SpinLoader";
 
 export default function Home() {
   return (
     <div>
-      <Header/>
+      <SpinLoader/>
     </div>
   );
 }
+  // 'use client' /--->    lado cliente
