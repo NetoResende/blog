@@ -5,7 +5,7 @@ import { readFile } from 'fs/promises'
 
 const ROOT_DIR = process.cwd();
 const JSON_POSTS_FILE_PACH = resolve(ROOT_DIR, 'src', 'db', 'seed', 'posts.json')
-const SIMULATE_WAIT_IN_MS = 3000;
+const SIMULATE_WAIT_IN_MS = 0;
 
 
 export class JsonPostRepository implements PostRepository{
