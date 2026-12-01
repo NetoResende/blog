@@ -1,9 +1,8 @@
 {
-    "window.zoomLevel": 1,
-    "editor.fontSize": 18,
+    "window.zoomLevel": 2,
+    "editor.fontSize": 18.3,
     "terminal.integrated.fontSize": 16,
     "editor.tabSize": 2,
-
 
     "code-runner.clearPreviousOutput": true,
     "code-runner.runInTerminal": true,
