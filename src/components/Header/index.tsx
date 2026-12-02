@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 export default function Header(){
   return (
     <header className="
@@ -7,7 +9,7 @@ export default function Header(){
         lg:text-7xl/normal lg:py-12
       ">
       <h1>
-        <a href="#">The Blog</a>
+        <Link href="#">The Blog</Link>
       </h1>
     </header>
   )
