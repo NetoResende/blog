@@ -10,9 +10,7 @@ export default function PostCoverImage({imageProps, linkProps}: PostCoverImagePr
   return (
     <Link
       {...linkProps}
-      className={
-        `w-full h-full overflow-hidden rounded-xl,
-        ${linkProps.className}`}
+      className={`w-full h-full overflow-hidden rounded-2xl,${linkProps.className}`}
     >
       <Image
         className={

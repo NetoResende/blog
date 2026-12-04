@@ -6,18 +6,17 @@ type PostHeadingProps ={
   as?: 'h1'| 'h2'
 }
 
-
 export default function PostHeading( {children, url, as:Tag='h2'}:PostHeadingProps ) {
 
   const HeadingClassesMap = {
-    h1: "text-2xl/tight sm:text-4xl",
-    h2: "text-2xl/tight sm:text-4xl"
+    h1: "text-2xl/tight sm:text-4xl font-extrabold",
+    h2: "text-2xl/tight font-bold",
   }
-  const commonClasses = "font-extrabold"
+  const commonClasses="";
 
   return (
-    <Tag className={`${HeadingClassesMap[Tag]}, ${commonClasses}`}>
-      <Link href={url}>{children}</Link>
+    <Tag className={`${HeadingClassesMap[Tag]},${commonClasses}`}>
+      <Link className="hover:text-slate-600 transition" href={url}>{children}</Link>
     </Tag>
   );
 }

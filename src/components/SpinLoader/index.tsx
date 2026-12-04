@@ -1,5 +1,5 @@
 type SpinLoaderProps = {
-  className?: string;
+  className: string;
 }
 export default function SpinLoader({className}: SpinLoaderProps){
   return (
