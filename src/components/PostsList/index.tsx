@@ -1,6 +1,8 @@
 import { postRepository } from "@/repositories/post";
 import PostCoverImage from "../PostCoverImage";
 import PostHeading from "../PostHeading";
+import { formatDateTime, formatDistanceToNow } from "@/utils/format-date-time";
+
 
 export default async function PostsList() {
   const posts = await postRepository.findAll();
@@ -26,8 +28,9 @@ export default async function PostsList() {
             <div className="flex flex-col gap-4 sm:justify-center">
               <time className="text-slate-600 block text-sm/tight"
                     dateTime={post.createdAt}
+                    title={formatDistanceToNow(post.createdAt)}
               >
-                {post.createdAt}
+                {formatDateTime(post.createdAt)}
               </time>
               <PostHeading as="h2" url="#">
                 {post.title}
