@@ -1,7 +1,6 @@
 import { postRepository } from "@/repositories/post";
 import PostCoverImage from "../PostCoverImage";
-import PostHeading from "../PostHeading";
-import { formatDateTime, formatDistanceToNow } from "@/utils/format-date-time";
+import PostSummary from "../PostSummary";
 
 
 export default async function PostsList() {
@@ -13,10 +12,12 @@ export default async function PostsList() {
                     lg:grid-cols-3"
     >
       {posts.map((post) => {
+        const postLink = `/post/${post.slug}`;
+        
         return (
           <div className="flex flex-col gap-4 group" key={post.id}>
             <PostCoverImage
-              linkProps={{ href:`/post/${post.slug}` }}
+              linkProps={{ href: postLink}}
               imageProps={{
                 width: 1200,
                 height: 720,
@@ -24,19 +25,13 @@ export default async function PostsList() {
                 alt: post.title,
               }}
             />
-
-            <div className="flex flex-col gap-4 sm:justify-center">
-              <time className="text-slate-600 block text-sm/tight"
-                    dateTime={post.createdAt}
-                    title={formatDistanceToNow(post.createdAt)}
-              >
-                {formatDateTime(post.createdAt)}
-              </time>
-              <PostHeading as="h2" url="#">
-                {post.title}
-              </PostHeading>
-              <p>{post.except}</p>
-            </div>
+            <PostSummary
+              postLink={postLink}
+              postHeading='h2'
+              createdAt={post.createdAt}
+              title={post.title}
+              except={post.except}
+            />
           </div>
         );
       })}
