@@ -1,10 +1,14 @@
+
 import PostCoverImage from "../PostCoverImage";
 import PostSummary from "../PostSummary";
+import { findAllPublicPosts } from "@/lib/post/queries";
 
 
-export default function PostFeatured() {
-  const slug = "qualquer-coisa";
-  const postLink = `/post/${slug}`;
+export default async function PostFeatured() {
+
+  const posts = await findAllPublicPosts();
+  const post = posts[0];
+  const postLink = `/post/${post.slug}`;
 
   return (
     <section className="grid grid-cols-1 gap-8 mb-16 group sm:grid-cols-2">
@@ -13,17 +17,17 @@ export default function PostFeatured() {
         imageProps={{
           width: 1200,
           height: 720,
-          src: "/images/banner.png",
-          alt: "alte da imagem",
+          src: post.coverImageUrl,
+          alt: post.title,
           priority: true,
         }}
       />
       <PostSummary
         postLink={postLink}
         postHeading="h1"
-        createdAt="2025-04-08T00:24:38.616Z"
-        title="Rotina matinal de pessoas altamente eficazes"
-        except="O Next.js também é uma boa escolha para quem quer se preocupar com performace e SEO."
+        createdAt={post.createdAt}
+        title={post.title}
+        except={post.except}
       />
     </section>
   );

@@ -21,15 +21,18 @@ export class JsonPostRepository implements PostRepository{
     return posts;
   }
 
-  async findAll(): Promise<postModel[]> {
+  async findAllPublic(): Promise<postModel[]> {
     await this.simulateWait();
+
+    console.log('\n', 'findAllPublic 1', '\n' )
+
     const posts = await this.readFromDisk();
-    return posts;
+    return posts.filter(post => post.published);
   }
 
   async findById(id: string): Promise<postModel>{
     await this.simulateWait();
-    const posts = await this.findAll();
+    const posts = await this.findAllPublic();
     const post = posts.find( post => post.id === id);
     if(!post) throw new Error("Post não encontrado!");
     return post;
